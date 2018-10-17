@@ -1,5 +1,3 @@
-# Modules
-
 Here are descriptions of the purposes and public interfaces of the modules in the class.
 
 **Contents**
