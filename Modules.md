@@ -62,6 +62,23 @@ This module defines some variables and a template for font size commands.
   - `\ScaleToNearestTenthPoint {<dim>} {<factor>}`
   - `\ScaleToNearestHundredthPoint {<dim>} {<factor>}`
 
+### The Object Type “fontsize”
+
+**Args:** none
+
+**Semantics:** Changes the font size and related parameters for the rest of the current group.
+
+### The Template “standard” (Object Type “fontsize”)
+
+**Attributes:**
+- point-size (length)
+- baseline-scale (real)
+- change-display-skips (boolean)
+- above-display-skip (skip)
+- above-display-short-skip (skip)
+- below-display-skip (skip)
+- below-display-short-skip (skip)
+
 
 ## Page Layout
 
