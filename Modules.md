@@ -54,12 +54,12 @@ This module defines some variables and a template for font size commands.
 - `\NormalBaselineScale` Provides the document baseline scale factor as a decimal expression.
 
 **Functions**
-- `\ScaleToNearestPoint {<dim>} {<factor>}` Scales `<dim>` by `<factor>` then rounds the result to the nearest TeX point.
-- `\ScaleToNearestHalfPoint {<dim>} {<factor>}` Scales `<dim>` by `<factor>` then rounds the result to the nearest half of a TeX point.
-- `\ScaleToNearestQuarterPoint {<dim>} {<factor>}` Scales `<dim>` by `<factor>` then rounds the result to the nearest fourth of a TeX point.
-- `\ScaleToNearestEigthPoint {<dim>} {<factor>}` Scales `<dim>` by `<factor>` then rounds the result to the nearest eighth of a TeX point.
-- `\ScaleToNearestTenthPoint {<dim>} {<factor>}` Scales `<dim>` by `<factor>` then rounds the result to the nearest tenth of a TeX point.
-- `\ScaleToNearestHundredthPoint {<dim>} {<factor>}` Scales `<dim>` by `<factor>` then rounds the result to the nearest hundredth of a TeX point.
+- `\ScaleToNearestPoint {<dim>} {<factor>}` Scales `<dim>` by `<factor>` then rounds the result to the nearest TeX point. The following similar functions are also provided:
+  - `\ScaleToNearestHalfPoint {<dim>} {<factor>}`
+  - `\ScaleToNearestQuarterPoint {<dim>} {<factor>}`
+  - `\ScaleToNearestEighthPoint {<dim>} {<factor>}`
+  - `\ScaleToNearestTenthPoint {<dim>} {<factor>}`
+  - `\ScaleToNearestHundredthPoint {<dim>} {<factor>}`
 
 
 ## Page Layout
