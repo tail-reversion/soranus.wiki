@@ -2,8 +2,9 @@ Here are descriptions of the purposes and public interfaces of the modules in th
 
 **Contents**
 1. [Utility](#utility)
-  1. [Scratch Variables](#scratch-variables)
+   1. [Scratch Variables](#scratch-variables)
 2. [Font Size](#font-size)
+   1. [Designer Utilities](#designer-utilities)
 3. [Page Layout](#page-layout)
 
 ## Utility
@@ -47,7 +48,7 @@ While the [l3kernel](https://github.com/latex3/latex3/tree/master/l3kernel) prov
 
 This module defines some variables and a template for font size commands.
 
-### Designer Utility Commands
+### Designer Utilities
 
 **Values**
 - `\NormalPointSize` Provides the document point size as a dimension expression.
