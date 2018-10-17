@@ -47,6 +47,20 @@ While the [l3kernel](https://github.com/latex3/latex3/tree/master/l3kernel) prov
 
 This module defines some variables and a template for font size commands.
 
+### Designer Utility Commands
+
+**Values**
+- `\NormalPointSize` Provides the document point size as a dimension expression.
+- `\NormalBaselineScale` Provides the document baseline scale factor as a decimal expression.
+
+**Functions**
+- `\ScaleToNearestPoint {<dim>} {<factor>}` Scales `<dim>` by `<factor>` then rounds the result to the nearest TeX point.
+- `\ScaleToNearestHalfPoint {<dim>} {<factor>}` Scales `<dim>` by `<factor>` then rounds the result to the nearest half of a TeX point.
+- `\ScaleToNearestQuarterPoint {<dim>} {<factor>}` Scales `<dim>` by `<factor>` then rounds the result to the nearest fourth of a TeX point.
+- `\ScaleToNearestEigthPoint {<dim>} {<factor>}` Scales `<dim>` by `<factor>` then rounds the result to the nearest eighth of a TeX point.
+- `\ScaleToNearestTenthPoint {<dim>} {<factor>}` Scales `<dim>` by `<factor>` then rounds the result to the nearest tenth of a TeX point.
+- `\ScaleToNearestHundredthPoint {<dim>} {<factor>}` Scales `<dim>` by `<factor>` then rounds the result to the nearest hundredth of a TeX point.
+
 
 ## Page Layout
 
