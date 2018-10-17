@@ -1,3 +1,3 @@
-Welcome to the soranus wiki!
+Information on the class development (including plans, goals, and ideas) and documentation of the public-facing parts can be found here. Traditional, LaTeXed documentation will also be produced after the class reaches the point of being production-ready.
 
 Public API documentation can be found in the [Modules page](https://github.com/tail-reversion/soranus/wiki/Modules).
