@@ -5,6 +5,8 @@ Here are descriptions of the purposes and public interfaces of the modules in th
    1. [Scratch Variables](#scratch-variables)
 2. [Font Size](#font-size)
    1. [Designer Utilities](#designer-utilities)
+   2. [The Object Type “fontsize”](#the-object-type-fontsize)
+   3. [The Template “standard” (Object Type “fontsize”)](#the-template-standard-object-type-fontsize)
 3. [Page Layout](#page-layout)
 
 ## Utility
