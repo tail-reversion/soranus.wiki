@@ -1,6 +1,6 @@
 This provides some basic things like scratch variables and general-use functions.
 
-### Scratch Variables
+## Scratch Variables
 
 While the [l3kernel](https://github.com/latex3/latex3/tree/master/l3kernel) provides some scratch variables for general use, it is prudent to define some specifically for use by the class code.
 
