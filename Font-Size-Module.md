@@ -1,6 +1,6 @@
 This module defines some variables and a template for font size commands.
 
-### Designer Utilities
+## Designer Utilities
 
 **Values**
 - `\NormalPointSize` Provides the document point size as a dimension expression.
@@ -14,13 +14,13 @@ This module defines some variables and a template for font size commands.
   - `\ScaleToNearestTenthPoint {<dim>} {<factor>}`
   - `\ScaleToNearestHundredthPoint {<dim>} {<factor>}`
 
-### The Object Type “fontsize”
+## The Object Type “fontsize”
 
 **Args:** none
 
 **Semantics:** Changes the font size and related parameters for the rest of the current group.
 
-### The Template “standard” (Object Type “fontsize”)
+## The Template “standard” (Object Type “fontsize”)
 
 **Attributes:**
 - point-size (length)
