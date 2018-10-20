@@ -11,7 +11,7 @@ This provides some basic things like scratch variables and general-use functions
 
 ### Scratch Variables
 
-While the [l3kernel](https://github.com/latex3/latex3/tree/master/l3kernel) provides some scratch variables for general use, it is prudent to define some specifically for use by the class code.
+While the [l3kernel](https://github.com/latex3/latex3/tree/master/l3kernel) provides some scratch variables for general use, it is prudent to define some specifically for use by the class code. It may be overkill to define so many, but this is a class and will include the functionality of several packages.
 
 - Token List
   1. `\l_soranus_tmpa_tl`
@@ -42,6 +42,16 @@ While the [l3kernel](https://github.com/latex3/latex3/tree/master/l3kernel) prov
   2. `\l_soranus_tmpb_box`
 
 
+### Functions
+
+- `\ScaleToNearestPoint {<dim>} {<factor>}` Scales `<dim>` by `<factor>` then rounds the result to the nearest TeX point. The following similar functions are also provided:
+  - `\ScaleToNearestHalfPoint {<dim>} {<factor>}`
+  - `\ScaleToNearestQuarterPoint {<dim>} {<factor>}`
+  - `\ScaleToNearestEighthPoint {<dim>} {<factor>}`
+  - `\ScaleToNearestTenthPoint {<dim>} {<factor>}`
+  - `\ScaleToNearestHundredthPoint {<dim>} {<factor>}`
+
+
 ## Font Size
 
 This module defines some variables and a template for font size commands.
@@ -51,14 +61,6 @@ This module defines some variables and a template for font size commands.
 **Values**
 - `\NormalPointSize` Provides the document point size as a dimension expression.
 - `\NormalBaselineScale` Provides the document baseline scale factor as a decimal expression.
-
-**Functions**
-- `\ScaleToNearestPoint {<dim>} {<factor>}` Scales `<dim>` by `<factor>` then rounds the result to the nearest TeX point. The following similar functions are also provided:
-  - `\ScaleToNearestHalfPoint {<dim>} {<factor>}`
-  - `\ScaleToNearestQuarterPoint {<dim>} {<factor>}`
-  - `\ScaleToNearestEighthPoint {<dim>} {<factor>}`
-  - `\ScaleToNearestTenthPoint {<dim>} {<factor>}`
-  - `\ScaleToNearestHundredthPoint {<dim>} {<factor>}`
 
 ### The Object Type “fontsize”
 
