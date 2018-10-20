@@ -66,18 +66,18 @@ This module defines some variables and a template for font size commands.
 
 **Args:** none
 
-**Semantics:** Changes the font size and related parameters for the rest of the current group.
+**Semantics:** Changes the font size and related parameters for the remainder of the current group.
 
 ### The Template “standard” (Object Type “fontsize”)
 
 **Attributes:**
-- point-size (length)
-- baseline-scale (real)
-- change-display-skips (boolean)
-- above-display-skip (skip)
-- above-display-short-skip (skip)
-- below-display-skip (skip)
-- below-display-short-skip (skip)
+- point-size (length, 10pt) The size of text.
+- baseline-scale (real, 1.2) The factor by which the point-size will be scaled to determine the distance between the baselines of two consecutive lines in a paragraph.
+- change-display-skips (boolean, false) If true, the display skips will be set, otherwise, the given display skip values will be ignored.
+- above-display-skip (skip, 0pt)
+- above-display-short-skip (skip, 0pt)
+- below-display-skip (skip, 0pt)
+- below-display-short-skip (skip, 0pt)
 
 
 ## Page Layout
