@@ -1,6 +1,6 @@
 Here are descriptions of the purposes and public interfaces of the modules in the class.
 
-**Contents**
+*Contents*
 1. [Utility](#utility)
 2. [Font Size](#font-size)
 3. [Page Layout](#page-layout)
