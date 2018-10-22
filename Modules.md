@@ -1,6 +1,6 @@
-Here are descriptions of the purposes and public interfaces of the modules in the class.
+Here are descriptions of the purposes and public interfaces of the modules in the class. The class modules often make use of templates such that there should only be _one_ template, but many instances. In these cases, thin wrapper commands will abstract over the underlying object and template, for the sake of clarity at the document designer level.
 
-*Contents*
+**Contents**
 1. [Utility](#utility)
 2. [Font Size](#font-size)
 3. [Page Layout](#page-layout)
@@ -78,6 +78,12 @@ This module defines some variables and a template for font size commands.
 - above-display-short-skip (skip, 0pt)
 - below-display-skip (skip, 0pt)
 - below-display-short-skip (skip, 0pt)
+
+### Preferred Designer Interface for Font Sizes
+
+- `\DeclareFontSize {<name>} {<attributes>}` Defines a font size, `<name>`, having the given `<attributes>`.
+- `\EditFontSize {<name>} {<attributes>}` Updates the existing font size, `<name>`, with the given `<attributes>`.
+- `\UseFontSize {<name>}` Invokes the font size, `<name>`.
 
 
 ## Page Layout
