@@ -44,12 +44,14 @@ While the [l3kernel](https://github.com/latex3/latex3/tree/master/l3kernel) prov
 
 ### Functions
 
-- `\ScaleToNearestPoint {<dim>} {<factor>}` Scales `<dim>` by `<factor>` then rounds the result to the nearest TeX point. The following similar functions are also provided:
-  - `\ScaleToNearestHalfPoint {<dim>} {<factor>}`
-  - `\ScaleToNearestQuarterPoint {<dim>} {<factor>}`
-  - `\ScaleToNearestEighthPoint {<dim>} {<factor>}`
-  - `\ScaleToNearestTenthPoint {<dim>} {<factor>}`
-  - `\ScaleToNearestHundredthPoint {<dim>} {<factor>}`
+`\ScaleToNearestPoint {<dim>} {<factor>}` <br>
+Scales `<dim>` by `<factor>` then rounds the result to the nearest TeX point. The following similar functions are also provided:
+- `\ScaleToNearestHalfPoint {<dim>} {<factor>}`
+- `\ScaleToNearestQuarterPoint {<dim>} {<factor>}`
+- `\ScaleToNearestEighthPoint {<dim>} {<factor>}`
+- `\ScaleToNearestTenthPoint {<dim>} {<factor>}`
+- `\ScaleToNearestHundredthPoint {<dim>} {<factor>}`
+
 
 
 ## Font Size
@@ -58,34 +60,85 @@ This module defines some variables and a template for font size commands.
 
 ### Designer Utilities
 
-**Values**
-- `\NormalPointSize` Provides the document point size as a dimension expression.
-- `\NormalBaselineScale` Provides the document baseline scale factor as a decimal expression.
+**Values:**
 
-### The Object Type “fontsize”
+`\NormalPointSize` <br>
+Provides the document point size as a dimension expression.
 
-**Args:** none
+`\NormalBaselineScale` <br>
+Provides the document baseline scale factor as a decimal expression.
 
-**Semantics:** Changes the font size and related parameters for the remainder of the current group.
 
-### The Template “standard” (Object Type “fontsize”)
+### Font Size Interface
 
 **Attributes:**
-- point-size (length, 10pt) The size of text.
-- baseline-scale (real, 1.2) The factor by which the point-size will be scaled to determine the distance between the baselines of two consecutive lines in a paragraph.
-- change-display-skips (boolean, false) If true, the display skips will be set, otherwise, the given display skip values will be ignored.
+- point-size (length, 10pt) <br>
+The size of text.
+- baseline-scale (real, 1.2) <br>
+The factor by which the point-size will be scaled to determine the distance between the baselines of two consecutive lines in a paragraph.
+- change-display-skips (boolean, false) <br>
+If true, the display skips will be set, otherwise, the given display skip values will be ignored.
 - above-display-skip (skip, 0pt)
 - above-display-short-skip (skip, 0pt)
 - below-display-skip (skip, 0pt)
 - below-display-short-skip (skip, 0pt)
 
-### Preferred Designer Interface for Font Sizes
+**Designer Commands:**
 
-- `\DeclareFontSize {<name>} {<attributes>}` Defines a font size, `<name>`, having the given `<attributes>`.
-- `\EditFontSize {<name>} {<attributes>}` Updates the existing font size, `<name>`, with the given `<attributes>`.
-- `\UseFontSize {<name>}` Invokes the font size, `<name>`.
+`\DeclareFontSize {<name>} {<attributes>}` <br>
+Defines a font size, `<name>`, having the given `<attributes>`.
+
+`\EditFontSize {<name>} {<attributes>}` <br>
+Updates the existing font size, `<name>`, with the given `<attributes>`.
+
+`\UseFontSize {<name>}` <br>
+Invokes the font size, `<name>`.
+
 
 
 ## Page Layout
 
 This module defines some variables and template for page layout.
+
+### Page Layout Interface
+
+**Attributes:**
+- text-width (length, 30pc) <br>
+The width of the text area.
+- text-height (length, 50pc) <br>
+The height of the text area.
+- two-column (boolean, false) <br>
+If true, a two-column format will fill the text area, using the column attributes. If false, a single column will fill the width of the text area, and the column attributes will be ignored.
+- column-sep (length, 1pc) <br>
+The horizontal distance between the columns of text.
+- column-rule-width (length, 0.4pt) <br>
+The width of the vertical rule between the two columns.
+- margin-par-width (length, 5pc) <br>
+The width of margin notes.
+- margin-par-sep (length, 1pc) <br>
+The horizontal distance between the edge of the text area and margin notes.
+- margin-par-push (length, 5pt) <br>
+The vertical distance added between two margin notes that are two close.
+- spine-margin (length, 1in) <br>
+The horizontal distance from the inner edge of the paper.
+- top-margin (length, 1in) <br>
+The vertical distance from the top of the paper.
+- header-height (length, 1pc) <br>
+The height of the header.
+- header-sep (length, 1pc) <br>
+The vertical distance between the top of the text area and the bottom of the header.
+- footer-height (length, 1pc) <br>
+The height of the footer.
+- footer-sep (length, 1pc) <br>
+The vertical distance between the bottom of the text area and the top of the header.
+
+**Designer Commands:***
+
+`\DeclarePageLayout {<name>} {<attributes>}` <br>
+Defines a page layout, `<name>`, having the given `<attributes>`.
+
+`\EditPageLayout {<name>} {<attributes>}` <br>
+Updates the existing page layout, `<name>`, with the given `<attributes>`.
+
+`\UsePageLayout {<name>}` <br>
+Invokes the page layout, `<name>`.
