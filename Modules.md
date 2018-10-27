@@ -132,7 +132,7 @@ The height of the footer.
 - footer-sep (length, 1pc) <br>
 The vertical distance between the bottom of the text area and the top of the header.
 
-**Designer Commands:***
+**Designer Commands:**
 
 `\DeclarePageLayout {<name>} {<attributes>}` <br>
 Defines a page layout, `<name>`, having the given `<attributes>`.
