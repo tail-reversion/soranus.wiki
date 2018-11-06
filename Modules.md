@@ -33,7 +33,7 @@ While the [l3kernel](https://github.com/latex3/latex3/tree/master/l3kernel) prov
 - Dimension
   1. `\l_soranus_tmpa_dim`
   2. `\l_soranus_tmpb_dim`
-- Skips
+- Skip
   1. `\l_soranus_tmpa_skip`
   2. `\l_soranus_tmpb_skip`
 - Floating Point
@@ -76,6 +76,12 @@ Provides the document baseline scale factor as a decimal expression.
 This module provides the class options and a more advanced interface for document designers.
 
 ### Options
+
+Just like any class, use
+
+`\documentclass[<options>]{soranus}`
+
+where the `<options>` are:
 
 `paper = <paper type>` <br>
 Sets the paper dimensions according to a standard paper size. Supported are:
