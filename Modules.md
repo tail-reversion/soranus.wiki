@@ -1,4 +1,4 @@
-Here are descriptions of the purposes and public interfaces of the modules in the class. The class modules often make use of templates such that there should only be _one_ template, but many instances. In these cases, thin wrapper commands will abstract over the underlying object and template, for the sake of clarity at the document designer level.
+Here are descriptions of the purposes and public interfaces of the modules in the class.
 
 **Contents**
 1. [Utility](#utility)
