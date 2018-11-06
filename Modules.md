@@ -2,9 +2,10 @@ Here are descriptions of the purposes and public interfaces of the modules in th
 
 **Contents**
 1. [Utility](#utility)
-2. [Class Options](#class-options)
-2. [Font Size](#font-size)
-3. [Page Layout](#page-layout)
+2. [Document Parameters](#document-parameters)
+3. [Class Options](#class-options)
+4. [Font Size](#font-size)
+5. [Page Layout](#page-layout)
 
 ## Utility
 
@@ -52,6 +53,21 @@ Scales `<dim>` by `<factor>` then rounds the result to the nearest TeX point. Th
 - `\ScaleToNearestEighthPoint {<dim>} {<factor>}`
 - `\ScaleToNearestTenthPoint {<dim>} {<factor>}`
 - `\ScaleToNearestHundredthPoint {<dim>} {<factor>}`
+
+
+
+## Document Parameters
+This module defines the key parameters that are global to the document (_i.e._ paper dimension, normal font size, _&c._).
+
+### Designer Utilities
+
+**Values:**
+
+`\NormalPointSize` <br>
+Provides the document point size as a dimension expression.
+
+`\NormalBaselineScale` <br>
+Provides the document baseline scale factor as a decimal expression.
 
 
 
@@ -125,16 +141,6 @@ When true, the document will be set for two-sided printing. If no value is provi
 ## Font Size
 
 This module defines some variables and a template for font size commands.
-
-### Designer Utilities
-
-**Values:**
-
-`\NormalPointSize` <br>
-Provides the document point size as a dimension expression.
-
-`\NormalBaselineScale` <br>
-Provides the document baseline scale factor as a decimal expression.
 
 
 ### Font Size Interface
