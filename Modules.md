@@ -2,6 +2,7 @@ Here are descriptions of the purposes and public interfaces of the modules in th
 
 **Contents**
 1. [Utility](#utility)
+2. [Class Options](#class-options)
 2. [Font Size](#font-size)
 3. [Page Layout](#page-layout)
 
@@ -45,12 +46,79 @@ While the [l3kernel](https://github.com/latex3/latex3/tree/master/l3kernel) prov
 ### Functions
 
 `\ScaleToNearestPoint {<dim>} {<factor>}` <br>
-Scales `<dim>` by `<factor>` then rounds the result to the nearest TeX point. The following similar functions are also provided:
+Scales `<dim>` by `<factor>` then rounds the result to the nearest TeX point. This function is fully-expandable. The following similar functions are also provided:
 - `\ScaleToNearestHalfPoint {<dim>} {<factor>}`
 - `\ScaleToNearestQuarterPoint {<dim>} {<factor>}`
 - `\ScaleToNearestEighthPoint {<dim>} {<factor>}`
 - `\ScaleToNearestTenthPoint {<dim>} {<factor>}`
 - `\ScaleToNearestHundredthPoint {<dim>} {<factor>}`
+
+
+
+## Class Options
+
+This module provides the class options and a more advanced interface for document designers.
+
+### Options
+
+`paper = <paper type>` <br>
+Sets the paper dimensions according to a standard paper size. Supported are:
+- `a2`–`a6`
+- `b2`–`b6`
+- `c2`–`c6`
+- `din-d2`–`din-d6`
+- `jis-b2`–`jis-b6`
+- `{,half-,government-}letter`
+- `{,junior-,government-}legal`
+- `tabloid`
+- `ledger`
+- `broadsheet`
+
+`point-size = <point size>` <br>
+Sets the normal point (font) size. _Any_ size is valid and will work, unless you insist on using a non-scalable font.
+
+`landscape` <br>
+Sets the document to landscape orientation.
+
+`two-side` <br>
+Sets the document to two-sided printing.
+
+
+### Designer Interface
+
+`\DocumentSetup {<options>}` <br>
+Sets the basic document parameters. This a more advanced version of the class options.
+
+`paper-width = <dimension>` <br>
+`paper-height = <dimension>` <br>
+Sets the width and height of the paper.
+
+`paper = <paper type>` <br>
+Set the paper dimensions as in the class options.
+
+`page-width = <dimension>` <br>
+`page-height = <dimension>` <br>
+Sets the width and height of the page. Use this if the document is to be trimmed down from a larger piece of paper.
+
+`edge-trim = <dimension>` <br>
+`top-trim = <dimension>` <br>
+Sets the amount to be trimmed from the (fore) edge and top of the paper.
+
+`binding-offset = <dimension>` <br>
+Sets the allowance made for binding in the spine.
+
+`point-size = <dimension>` <br>
+`baseline-scale = <real number>` <br>
+Sets the normal font size and the factor by which the distance between two consecutive baselines is calculated, relative to the `point-size`.
+
+`no-trim = true|false` <br>
+When true, the page size will automatically be set to the paper size, and any trims provided will be ignored. If no value is provided, true is used.
+
+`landscape = true|false` <br>
+When true, the paper dimensions will be swapped. If no value is provided, true is used.
+
+`two-side = true|false` <br>
+When true, the document will be set for two-sided printing. If no value is provided, true is used.
 
 
 
