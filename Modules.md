@@ -13,6 +13,8 @@ This provides some basic things like scratch variables and general-use functions
 
 ### Scratch Variables
 
+**(Use these only for developing modules.)**
+
 While the [l3kernel](https://github.com/latex3/latex3/tree/master/l3kernel) provides some scratch variables for general use, it is prudent to define some specifically for use by the class code. It may be overkill to define so many, but this is a class and will include the functionality of several packages.
 
 - Token List
