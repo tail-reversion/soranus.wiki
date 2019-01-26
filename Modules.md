@@ -123,12 +123,6 @@ This module defines some variables and a template for font size commands.
 The size of text.
 - baseline-scale (real, 1.2) <br>
 The factor by which the point-size will be scaled to determine the distance between the baselines of two consecutive lines in a paragraph.
-- change-display-skips (boolean, false) <br>
-If true, the display skips will be set, otherwise, the given display skip values will be ignored.
-- above-display-skip (skip, 0pt)
-- above-display-short-skip (skip, 0pt)
-- below-display-skip (skip, 0pt)
-- below-display-short-skip (skip, 0pt)
 
 **Designer Commands:**
 
