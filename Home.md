@@ -4,7 +4,7 @@ Public API documentation can be found in the [Modules page](https://github.com/t
 
 **Requirements:**
 - LaTeX distribution with `l3kernel` bundle, release 2018-02-21 or later.
-- pdfTeX, XeTeX, or LuaTeX engine.
+- pdfTeX, pTeX, upTeX, XeTeX, or LuaTeX engine.
 - 400 Mega-Hertz, Quand-Band, Dual-Wield Flux Capacitor.
 
 **The following actually work:**
@@ -12,3 +12,4 @@ Public API documentation can be found in the [Modules page](https://github.com/t
 - font sizes
 - paper size and trim
 - page layout
+- page style
