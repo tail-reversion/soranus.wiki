@@ -24,7 +24,7 @@ Scales `<dim>` by `<factor>` then rounds the result to the nearest TeX point. Th
 
 
 ## Document Parameters
-This module defines the key parameters that are global to the document (_i.e._ paper dimension, normal font size, _&c._).
+This module defines the key parameters that are global to the document (i.e. paper dimension, normal font size, &c.).
 
 ### Designer Utilities
 
