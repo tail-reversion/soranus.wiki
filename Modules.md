@@ -13,14 +13,6 @@ This provides some basic things like general-use functions.
 
 ### Functions
 
-`\ScaleToNearestPoint {<dim>} {<factor>}` <br>
-Scales `<dim>` by `<factor>` then rounds the result to the nearest TeX point. This function is fully-expandable. The following similar functions are also provided:
-- `\ScaleToNearestHalfPoint {<dim>} {<factor>}`
-- `\ScaleToNearestQuarterPoint {<dim>} {<factor>}`
-- `\ScaleToNearestEighthPoint {<dim>} {<factor>}`
-- `\ScaleToNearestTenthPoint {<dim>} {<factor>}`
-- `\ScaleToNearestHundredthPoint {<dim>} {<factor>}`
-
 
 
 ## Document Parameters
